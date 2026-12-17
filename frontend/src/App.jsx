@@ -76,7 +76,7 @@ function App() {
     try {
 
       const response = await fetch(
-        'http://localhost:8080/api/resume/analyze',
+        'https://resumeai-backend-4dt7.onrender.com/api/resume/analyze',
         {
           method: 'POST',
           body: formData
